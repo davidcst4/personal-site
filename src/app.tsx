@@ -1,4 +1,5 @@
-import { FaArrowRight, FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { ImArrowUpRight2 } from "react-icons/im";
 
 export function App() {
   return (
@@ -35,19 +36,41 @@ export function App() {
           </p>
           <div className="flex gap-4">
             <a
-              className="bg-zinc-800 hover:bg-zinc-900 rounded py-2 px-3 flex items-center gap-2"
+              className="bg-zinc-800 hover:bg-zinc-900 rounded py-2 px-4 flex items-center gap-2"
               href="https://github.com/davidcst4"
             >
               <FaGithub />
               <span className="text-sm font-semibold">Github</span>
             </a>
             <a
-              className="bg-zinc-800 hover:bg-zinc-900 rounded py-2 px-3 flex items-center gap-2"
+              className="bg-zinc-800 hover:bg-zinc-900 rounded py-2 px-4 flex items-center gap-2"
               href="https://linkedin.com/in/davidcsta"
             >
               <FaLinkedin />
               <span className="text-sm font-semibold">Linkedin</span>
             </a>
+          </div>
+          <div>
+            <div className="w-full border border-zinc-900 flex items-center justify-between p-4 text-sm rounded">
+              <div className="flex flex-col gap-1 item">
+                <span className="font-semibold">Name</span>
+                <span className="text-zinc-300">Description</span>
+              </div>
+              <div className="flex gap-2">
+                <a
+                  className="p-2 bg-zinc-800 hover:bg-zinc-900 flex items-center rounded"
+                  href=""
+                >
+                  <FaGithub />
+                </a>
+                <a
+                  className="p-2 bg-zinc-800 hover:bg-zinc-900 flex items-center rounded"
+                  href=""
+                >
+                  <ImArrowUpRight2 />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
